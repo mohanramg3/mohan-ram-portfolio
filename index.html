@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohan Ram G. — Software Developer</title>
+    <meta name="description" content="Portfolio of Mohan Ram G., a software developer building intelligent applications, modern web experiences, and practical digital solutions through code." />
+    <meta name="author" content="Mohan Ram G." />
+    <meta name="theme-color" content="#0B0D12" />
+    <link rel="canonical" href="https://your-site-url.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohan Ram G. — Software Developer" />
+    <meta property="og:description" content="Building intelligent applications, modern web experiences, and practical digital solutions through code." />
+    <meta property="og:url" content="https://your-site-url.com/" />
+    <meta property="og:image" content="https://your-site-url.com/favicon.svg" />
+    <meta property="og:site_name" content="Mohan Ram G." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mohan Ram G. — Software Developer" />
+    <meta name="twitter:description" content="Building intelligent applications, modern web experiences, and practical digital solutions through code." />
+    <meta name="twitter:image" content="https://your-site-url.com/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <script>
+      // Apply saved/system theme before paint to avoid flashing the wrong theme
+      (function () {
+        try {
+          var stored = localStorage.getItem('mr-theme');
+          var dark = stored
+            ? stored === 'dark'
+            : !window.matchMedia || !window.matchMedia('(prefers-color-scheme: light)').matches;
+          document.documentElement.classList.toggle('dark', dark);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
